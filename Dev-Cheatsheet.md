@@ -41,6 +41,10 @@ reset local repository to the state of last commit
 ```bash
 git reset --hard HEAD
 ```
+remove local branch
+```bash
+git branch -D create-basic-mvc
+```
 ### Common rake commands
 * run the required migrations until it has reached the specified version
 ```bash
