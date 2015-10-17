@@ -37,7 +37,10 @@ git branch
 ```bash
 git log
 ```
-
+reset local repository to the state of last commit
+```bash
+git reset --hard HEAD
+```
 ### Common rake commands
 * run the required migrations until it has reached the specified version
 ```bash
