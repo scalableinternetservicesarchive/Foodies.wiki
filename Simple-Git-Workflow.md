@@ -31,4 +31,5 @@ Login Github account and create pull request on Github website
 ## Delete your pull request:
 If pull request is not OK, close it on Github and delete your local branch by using: 
 	$ git branch -D <branch-name> 
+##	
 	
