@@ -32,4 +32,4 @@ Login Github account and create pull request on Github website
 If pull request is not OK, close it on Github and delete your local branch by using: 
 	$ git branch -D <branch-name> 
 
-## 
+## END
