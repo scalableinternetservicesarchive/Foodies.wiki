@@ -1,4 +1,3 @@
-# Basic Git Workflow
 
 ## Before you start to work on your new feature, do the following: 
 	$ git pull		    # local code update from remote server
