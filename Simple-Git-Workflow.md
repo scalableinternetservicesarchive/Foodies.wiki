@@ -1,7 +1,7 @@
 # Basic Git Workflow
 
 ## Before you start to work on your new feature, do the following: 
-	$ git pull		# local code update from remote server
+	$ git pull		    # local code update from remote server
 	$ bundle install	# gem update
 	$ rake db:migrate	# database schema update
 	$ rake db:reset		# drop old database, generate new database, and input seed data
