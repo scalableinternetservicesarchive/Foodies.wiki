@@ -7,7 +7,7 @@
 	$ rake db:reset		# drop old database, generate new database, and input seed data
 
 ## Create new feature/branch: 
-	$ git branch 		# check which branch you are on
+	$ git branch 		  # check which branch you are on
 	$ git checkout master	# if not on master branch, change it by this command
 	$ git checkout -b <new-feature-name>	# create new branch 
 
@@ -26,8 +26,7 @@
 
 ## Push your changes to the remote server: 
 	$ git push origin <branch-name/your-feature>  # push to remote server
-Login Github account
-Create pull request on Github website
+Login Github account and create pull request on Github website
 
 ## Delete your pull request:
 If pull request is not OK, close it on Github and delete your local branch by using: 
