@@ -1,0 +1,3 @@
+- [ ] before_action :authenticate_user! in controllers
+- [ ] investigate button_to, link_to, and url helper
+- [ ] investigate adding javascript
