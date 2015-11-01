@@ -1,3 +1,5 @@
-- [ ] before_action :authenticate_user! in controllers
-- [ ] investigate button_to, link_to, and url helper
+- [x] before_action :authenticate_user! in controllers
+- [x] investigate button_to, link_to, and url helper
 - [ ] investigate adding javascript
+- [ ] in recipe controller, has_many :masterpieces dependent: :destroy
+- [ ] masterpice edit bug
