@@ -13,4 +13,6 @@ cd /home/ec2-user/.tsung/log/2015XXXX-XXXX
 ```
 tsung_stats.pl
 ```
-
+```
+scp -r -i Foodies.pem ec2-user@ec2-...us-west-2.compute.amazonaws.com:/home/ec2-user/.tsung/log/ ./tmp/tsung_logs
+```
