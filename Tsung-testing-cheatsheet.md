@@ -44,11 +44,11 @@
   - select the corresponding folder 2015XXXX-XXXX
   - check graph.html, pay attention to the following graph
 
-   | Graph                                  | It is BAD if the following is true :-1:                           |
-   | :------------------------------------- | :---------------------------------------------------------------- |
-   | Response Time - Transactions and Pages | Transaction duration > 2000 ms                                    |
-   | Throughput - New Users                 | users_count and finish_users_count lines are not at the same pace |
-   | HTTP return code Status (rate)         | a lot of 4XX, 5XX return codes                                    |
+      | Graph                                  | It is BAD if the following is true :-1:                           |
+      | :------------------------------------- | :---------------------------------------------------------------- |
+      | Response Time - Transactions and Pages | Transaction duration > 2000 ms                                    |
+      | Throughput - New Users                 | users_count and finish_users_count lines are not at the same pace |
+      | HTTP return code Status (rate)         | a lot of 4XX, 5XX return codes                                    |
 11. on local machine, if you are interested in inspecting the log on local machine, you could copy the log files over
 
    ```
