@@ -14,7 +14,7 @@
    ```
    scp -i Foodies.pem ./load_tests/test.xml ec2-user@ec2-...us-west-2.compute.amazonaws.com:~
    ```
-5. in another terminal tab, connect to remove tsung machine
+5. in another terminal tab, connect to remote tsung machine
 
    ```
    ssh -i Foodies.pem ec2-user@ec2-...us-west-2.compute.amazonaws.com
