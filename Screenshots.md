@@ -1,42 +1,42 @@
 ### Homepage
-![](https://dl.dropboxusercontent.com/u/84778126/foodies/screenshots/home1.png)
+![](https://image.ibb.co/idafyF/home1.png)
 
 ***
 
 ### Homepage: hover mouse on recipe
-![](https://dl.dropboxusercontent.com/u/84778126/foodies/screenshots/home2.png)
+![](https://image.ibb.co/h6wW5v/home2.png)
 
 ***
 
 ### See a recipe
-![](https://dl.dropboxusercontent.com/u/84778126/foodies/screenshots/recipe1.png)
+![](https://image.ibb.co/bzRndF/recipe1.png)
 
 ***
 
 ### See a masterpiece
-![](https://dl.dropboxusercontent.com/u/84778126/foodies/screenshots/masterpiece.png)
+![](https://image.ibb.co/bx7tJF/masterpiece.png)
 
 ***
 
 ### Search for recipe
-![](https://dl.dropboxusercontent.com/u/84778126/foodies/screenshots/search1.png)
+![](https://image.ibb.co/jE7okv/search1.png)
 
 ***
 
 ### Search for recipe based on tag
-![](https://dl.dropboxusercontent.com/u/84778126/foodies/screenshots/search2.png)
+![](https://image.ibb.co/cRw3JF/search2.png)
 
 ***
 
 ### Search for user
-![](https://dl.dropboxusercontent.com/u/84778126/foodies/screenshots/search3.png)
+![](https://image.ibb.co/bQzesa/search3.png)
 
 ***
 
 ### Profile page
-![](https://dl.dropboxusercontent.com/u/84778126/foodies/screenshots/profile.png)
+![](https://image.ibb.co/ms1LyF/profile.png)
 
 ***
 
 ### Create new recipe
-![](https://dl.dropboxusercontent.com/u/84778126/foodies/screenshots/recipe2.png)
+![](https://image.ibb.co/jhcFXa/recipe2.png)
