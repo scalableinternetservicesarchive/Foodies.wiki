@@ -3,17 +3,17 @@
 
 ***
 
-### Homepage: hover mouse on recipe
+### Homepage: hover over a recipe to view the description snippet
 ![](https://image.ibb.co/h6wW5v/home2.png)
 
 ***
 
-### See a recipe
+### View recipe detail
 ![](https://image.ibb.co/bzRndF/recipe1.png)
 
 ***
 
-### See a masterpiece
+### View masterpiece detail
 ![](https://image.ibb.co/bx7tJF/masterpiece.png)
 
 ***
